@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondos -->
+    <color name="bg_dark">#0F0F23</color>
+    <color name="surface">#1E1E3A</color>
+    <color name="divider">#2A2A4A</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#7878A8</color>
+
+    <!-- Acento -->
+    <color name="accent">#6C63FF</color>
+    <color name="accent_dark">#4B44CC</color>
+
+    <!-- Estados -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#FF5252</color>
+    <color name="warning">#FFA726</color>
+
+    <!-- Compatibilidad con Material -->
+    <color name="purple_200">#6C63FF</color>
+    <color name="purple_500">#6C63FF</color>
+    <color name="purple_700">#4B44CC</color>
+    <color name="teal_200">#4CAF50</color>
+    <color name="teal_700">#388E3C</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

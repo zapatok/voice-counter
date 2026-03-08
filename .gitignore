@@ -1,0 +1,16 @@
+# Android Studio generated
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Gradle wrapper jar (se genera automáticamente)
+gradle/wrapper/gradle-wrapper.jar
+gradlew
+gradlew.bat

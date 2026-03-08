@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceCounter</string>
+    <string name="btn_mic">🎙 Hablar</string>
+    <string name="btn_undo">↩ Deshacer</string>
+    <string name="btn_reset">⟳ Reiniciar</string>
+    <string name="label_total">TOTAL</string>
+    <string name="label_history">HISTORIAL</string>
+    <string name="hint_start">Presiona el micrófono y di un número</string>
+</resources>
